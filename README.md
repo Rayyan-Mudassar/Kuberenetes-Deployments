@@ -1,7 +1,7 @@
 
 # The Directory — Flask + Postgres on Kubernetes (minikube → Amazon EKS with Helm)
 
-A small people-directory app (add up to 5 people, click a card to flip it and see their details), built to practice deploying a real multi-service application on Kubernetes. It started as six hand-written manifests on minikube and is now packaged as a **Helm chart and deployed to Amazon EKS** with persistent EBS storage and a public AWS load balancer.
+A small people-directory app (add up to 5 people, click a card to flip it and see their details), built to practice deploying a real multi-service application on Kubernetes. It started as six hand-written manifests on minikube and is now packaged as a **Helm chart and deployed to Amazon EKS** with persistent EBS storage and a public AWS load balancer, built using Terraform.
 
 > **SCREENSHOT — the finished app.**
 <img width="1600" height="900" alt="Screenshot (84)" src="https://github.com/user-attachments/assets/7fa8b448-c0c7-4254-bd43-25470db295b5" />
